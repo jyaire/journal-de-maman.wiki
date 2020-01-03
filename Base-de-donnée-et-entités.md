@@ -1,4 +1,4 @@
 * journaux
-** test
+- id
 * articles
 * users
