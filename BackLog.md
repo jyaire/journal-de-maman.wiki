@@ -3,7 +3,7 @@
 3 statuts : anonyme (visiteur), enregistré (utilisateur) et administrateur.
 
 * En tant que visiteur, j'ai accès à une page d'accueil afin de comprendre le but du site.
-* En tant que visiteur, je peux me créer un compte afin de pouvoir me connecter.
+* En tant que visiteur, je peux demander un accès afin de pouvoir me connecter.
 * En tant que visiteur, je peux me connecter afin d'avoir accès au sommaire du contenu.
 
 ***
