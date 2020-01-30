@@ -13,6 +13,7 @@
 * En tant qu'utilisateur, je peux faire une recherche afin de trouver des articles.
 * En tant qu'utilisateur, je peux entrer du texte afin d'ajouter le contenu d'une date.
 * En tant qu'utilisateur, je peux modifier du contenu que j'ai moi-même ajouté.
+* En tant qu'utilisateur, je peux télécharger le contenu d'un journal en PDF.
 
 ***
 
