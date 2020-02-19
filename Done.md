@@ -7,5 +7,8 @@
 * Mise en place de app.scss et de la navbar, avec conditions si connecté ou non (29/01/2020)
 * Navigation et mise en forme de la page "Journaux" vers les pages du journal (30/01/2020).
 * Mise en forme des éditions et des ajouts de journaux et d'articles.
-
-La lecture des articles du journal est actuellement publique.
+* Gestion des utilisateurs : user (demandent une connexion); lecteurs (approuvés par l'administrateur), administrateur.
+* Formulaire pour demander un accès, partie admin pour l'approuver.
+* Sécurisation des routes pour ne donner accès au journal, à l'édition et à l'ajout qu'aux lecteurs approuvés.
+* Tris par date des journaux et des pages.
+* Ajout des auteurs (pour une page écrit par quelqu'un d'autre que maman), des noms de ceux qui ajoutent ou modifient les articles, ainsi que les dates de ces actions. (18/02/2020)
