@@ -14,4 +14,4 @@ Cette idée m'est venue en cherchant des cas pratiques d'utilisation de ce que j
 
 Le site est codé en PHP et tourne sous Symfony 5.
 La base de donnée est en MySQL.
-L'apparence est gérée en CSS et utilise Bootstrap.
+L'apparence est gérée en SCSS et utilise Bootstrap.
