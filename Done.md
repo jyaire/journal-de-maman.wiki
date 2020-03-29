@@ -12,4 +12,6 @@
 * Sécurisation des routes pour ne donner accès au journal, à l'édition et à l'ajout qu'aux lecteurs approuvés.
 * Tris par date des journaux et des pages.
 * Ajout des auteurs (pour une page écrit par quelqu'un d'autre que maman), des noms de ceux qui ajoutent ou modifient les articles, ainsi que les dates de ces actions. (18/02/2020)
+* Possibilité de mettre une page dans ses favoris et de la retrouver depuis son profil.
 * Formulaire de recherche sur le contenu des pages pour les utilisateurs lecteurs et admin (15/03/2020).
+* Possibilité d'ajouter des commentaires sous une page, supprimables par l'administrateur (29/03/2020).
