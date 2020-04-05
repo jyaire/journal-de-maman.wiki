@@ -10,6 +10,8 @@ Cette idée m'est venue en cherchant des cas pratiques d'utilisation de ce que j
 * recherche possible sur un terme
 * liste des journaux physiques avec date de début et date de fin
 
+Voir la page "[Choses réalisées](https://github.com/jyaire/journal-de-maman/wiki/Done)" pour voir l'avancée du projet en direct...
+
 ## Technique
 
 Le site est codé en PHP et tourne sous Symfony 5.
