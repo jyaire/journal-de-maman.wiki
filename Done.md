@@ -16,3 +16,4 @@
 * Formulaire de recherche sur le contenu des pages pour les utilisateurs lecteurs et admin (15/03/2020).
 * Possibilité d'ajouter des commentaires sous une page, supprimables par l'administrateur (29/03/2020).
 * Bouton "Télécharger en PDF" ajouté sur la page de chaque journal (05/04/2020).
+* Possibilité d'ajouter des photos ou des PDF sur chaque article du journal (26/12/2020).
