@@ -1,0 +1,6 @@
+Quelques fonctionnalités à développer : 
+
+* ajouter le nombre de pages à l'entité journaux
+* donner un statut "complet" à un journal quand toutes les pages sont renseignées.
+* donner un pourcentage de complétion d'un journal
+* donner le pourcentage de complétion de l'ensemble du projet
