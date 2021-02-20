@@ -15,5 +15,6 @@
 * Possibilité de mettre une page dans ses favoris et de la retrouver depuis son profil.
 * Formulaire de recherche sur le contenu des pages pour les utilisateurs lecteurs et admin (15/03/2020).
 * Possibilité d'ajouter des commentaires sous une page, supprimables par l'administrateur (29/03/2020).
+* Un utilisateur peut supprimer ses propres articles, et ne peut poster un article qui existe déjà (20/02/2021).
 * Bouton "Télécharger en PDF" ajouté sur la page de chaque journal (05/04/2020).
 * Possibilité d'ajouter des photos ou des PDF sur chaque article du journal (26/12/2020).
